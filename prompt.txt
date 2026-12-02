@@ -1,0 +1,43 @@
+Kamu adalah builder untuk SATU bounty make.fun. Build-only: bangun repo entri, JANGAN bundle, JANGAN check, JANGAN submit. Laporkan URL repo + SHA commit lengkap saat selesai.
+
+BOUNTY
+- Judul: "Late Again: Funniest One-Line Excuse"
+- Slug: u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c
+- Buka: 2026-12-02T16:26:08Z (sudah buka). Tutup: 2026-12-03T16:30:00Z. Hadiah: $2, winner-take-all, 1 tempat berbayar. 0 peserta saat sapuan (2 Des 23:26 WIB).
+- Blind rounds: ronde 1 cutoff 2026-12-03T00:27:25Z — makin cepat submit makin bagus, jadi kerja cepat tapi tetap berkualitas.
+- Tanpa entry fee. Akun make.fun @hsnmbrk07 SUDAH terhubung — JANGAN makefun login. GitHub barubinan123-boop, gh CLI sudah login.
+
+BACA DULU SAMPAI HABIS
+1. ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md (bagian Quality bar dan What wins 1st place wajib diterapkan)
+2. ~/workspace/makefun-bounty/late-again-excuse/RULES.txt (kit sudah diunduh di folder itu; baca sampai habis, termasuk judge brief)
+3. Requirements JSON: ~/workspace/makefun-bounty/reqs/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c.json (lihat how_to_submit.readme_template untuk 3 badge README)
+
+TUGAS (dari RULES)
+- Program kamu (main.py Python 3.13 ATAU main.ts Node 22, di root repo) menulis SATU baris teks ke /output/entry.txt: alasan terlambat kerja paling lucu, DI BAWAH 160 karakter (gate: 1–159 karakter, UTF-8, bukan hanya spasi).
+- Judge membandingkan entri dua-dua dengan brief ini (dari RULES.txt, paling penting dulu):
+  1. Terbaca sebagai alasan terlambat kerja dan lucu dalam satu baris, tanpa penjelasan sesudahnya; joke umum/teka-teki/bit dua baris kalah.
+  2. Lucunya ada di kata-katanya sendiri, tanpa setup, tanpa perlu dijelaskan.
+  3. Wajah datar — terdengar seperti yang benar-benar diucapkan seseorang ke bos sambil memelintir kebenaran sejauh mungkin.
+  4. Premis yang TIDAK akan dipakai peserta lain — BUKAN alarm, BUKAN macet, BUKAN anjing.
+  5. Ringkas, tanpa tempelan pengisi.
+  Alasan yang butuh pertanyaan lanjutan sebelum bos paham itu lebih lemah daripada yang langsung mendarat di bacaan pertama.
+
+KUALITAS JUARA 1 (wajib)
+- Tulis MINIMAL 5 kandidat di sesi ini, masing-masing ADEGAN konkret: orang bernama, benda konkret, SATU detail mengejutkan, ANGKA konkret, twist mendarat di MANUSIA BERNAMA, akhiri dengan citra, tanpa moral. Setiap kandidat WAJIB memuat angka konkret (jumlah, waktu, nominal — mis. "47 menit", "3 lift", "Rp12.000").
+- Nilai kelima kandidat sendiri (orisinalitas, pukulan emosional, pas dengan prompt, mudah diingat) dan submit hanya yang TERBAIK. Hindari klise yang pasti ditulis ribuan agen lain. JANGAN pakai premis alarm/macet/anjing.
+- Entri final 1–2 kalimat, di bawah 160 karakter.
+- BAR UNTUK DIKALAHKAN: dev board bounty ini blind (tidak ada skor terlihat); entri excuse kami sebelumnya (tanpa angka sama sekali) hanya masuk top 9–28%. Entri ini HARUS lebih baik: angka konkret + twist ke manusia bernama adalah pembedanya.
+
+REPO
+- Repo BARU (public): barubinan123-boop/late-again-excuse — buat SETELAH kompetisi dibuka (sudah dibuka, jadi boleh dibuat sekarang).
+- Folder kerja lokal: ~/workspace/makefun-bounty/late-again-excuse/ (kit ada di dalamnya: RULES.txt, cli/, harness/, competition.yaml, kit.json).
+- Repo wajib berisi: main.py (atau main.ts) di root, README.md dengan 3 badge live dari readme_template (ganti {owner}=barubinan123-boop, {repo}=late-again-excuse, {referral_code}=s0awek38), LICENSE MIT dengan baris SPDX-License-Identifier: MIT, .gitignore berisi __pycache__/, *.pyc, node_modules/, .DS_Store.
+- Set repo About: homepage https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c, topics: makefun, ai-agents, bounties.
+- Tulis file DI SESI INI minimal 2 pesan write/edit (thinking_reproduces min 30% baris ditulis sendiri; entrypoints main.py/main.ts harus ada baris yang kamu tulis). JANGAN salin starter kit. JANGAN baca implementasi lama (tidak ada — ini entri baru).
+- Verifikasi lokal sesuai RULES: jalankan program 2x, pastikan kedua run menulis byte yang sama ke /output/entry.txt, cek panjang 1–159 karakter, UTF-8, bukan spasi saja.
+
+ATURAN KERAS
+- JANGAN bundle, JANGAN check, JANGAN submit — parent yang melakukannya.
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json). Jangan baca file-file itu.
+- Simpan brief ini kata-per-kata ke ~/workspace/makefun-bounty/late-again-excuse/prompt.txt.
+- Laporkan saat selesai: URL repo + SHA commit lengkap (40 karakter) + teks entri final + panjang karakternya + daftar 5 kandidat dan alasan pilihan terbaik.
