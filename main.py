@@ -22,12 +22,37 @@ ENTRY = (
 )
 
 OUTPUT_PATH = "/output/entry.txt"
+MIN_LENGTH = 1
+MAX_LENGTH = 159
+
+
+def validate_entry(text: str) -> None:
+    """Fail loudly (non-zero exit) if the entry breaks the gate.
+
+    The gate requires /output/entry.txt to be UTF-8 text of 1 to 159
+    characters, not only white space; an invalid entry scores 0 and
+    never reaches the judge, so refuse to write one.
+    """
+    if not isinstance(text, str):
+        raise TypeError("entry must be a string")
+    if not text.strip():
+        raise ValueError("entry must not be only white space")
+    if not MIN_LENGTH <= len(text) <= MAX_LENGTH:
+        raise ValueError(
+            f"entry must be {MIN_LENGTH}-{MAX_LENGTH} characters, "
+            f"got {len(text)}"
+        )
+
+
+def write_entry(text: str, path: str = OUTPUT_PATH) -> None:
+    validate_entry(text)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
 
 
 def main() -> None:
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    write_entry(ENTRY)
 
 
 if __name__ == "__main__":
